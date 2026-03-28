@@ -32,7 +32,7 @@
         }
     },
     "ascending": "Ascendent",
-    "audio": "Àudio",
+    "audio": "{count, plural, one{Audio} other{Audio}}",
     "autoPlay": "Reproducció automàtica",
     "backgroundBlur": "Desenfocament del fons",
     "backgroundOpacity": "Opacitat del fons",
