@@ -754,5 +754,9 @@
     "settingsHomeBannerInformationDesc": "מידע בשביל להציג באנר ביתי",
     "settingsHomeBannerInformationTitle": "דגלון מידע",
     "settingsHomeNextUpDesc": "סוג פוסטרים המוצגים במסך המחוונים",
-    "settingsHomeNextUpTitle": "הפוסטרים הבאים בתור"
+    "settingsHomeNextUpTitle": "הפוסטרים הבאים בתור",
+    "appLockPattern": "תבנית",
+    "confirmPin": "אישור PIN",
+    "drawPattern": "צייר תבנית",
+    "confirmPattern": "צייר את התבנית שוב"
 }
