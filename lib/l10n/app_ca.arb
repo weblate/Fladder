@@ -32,7 +32,7 @@
         }
     },
     "ascending": "Ascendent",
-    "audio": "{count, plural, one{Audio} other{Audio}}",
+    "audio": "{count, plural, one{Audio} other{Audios}}",
     "autoPlay": "Reproducció automàtica",
     "backgroundBlur": "Desenfocament del fons",
     "backgroundOpacity": "Opacitat del fons",
@@ -89,7 +89,7 @@
     "dateAdded": "Afegit el",
     "dateLastContentAdded": "Últim contingut afegit el",
     "datePlayed": "Reproduït el",
-    "days": "Dies",
+    "days": "{count, plural, one{Dia} other{Dies}}",
     "delete": "Eliminar",
     "deleteFileFromSystem": "Aquest element {item} serà esborrat del sistema de fitxers i la Llibreria de mitjans. Esta segur de voler continuar?",
     "@deleteFileFromSystem": {
@@ -268,11 +268,11 @@
     "mediaTypeFolder": "{count, plural, one{Carpeta} other{Carpetes}}",
     "mediaTypeMovie": "{count, plural, one{Pel·licula} other{Pel·licules}}",
     "mediaTypePerson": "{count, plural, one{Persona} other{Persones}}",
-    "mediaTypePhoto": "Foto",
-    "mediaTypePhotoAlbum": "Album de fotos",
-    "mediaTypePlaylist": "Llista de reproducció",
-    "mediaTypeSeason": "Temporada",
-    "mediaTypeSeries": "Series",
+    "mediaTypePhoto": "{count, plural, one{Foto} other{Fotos}}",
+    "mediaTypePhotoAlbum": "{count, plural, one{Album de fotos} other{Albums de fotos}}",
+    "mediaTypePlaylist": "{count, plural, one{Llista de reproducció} other{Llistes de reproducció}}",
+    "mediaTypeSeason": "{count, plural, one{Temporada} other{Temporades}}",
+    "mediaTypeSeries": "{count, plural, one{Serie} other{Series}}",
     "metaDataSavedFor": "Metadades de {item} guardades",
     "@metaDataSavedFor": {
         "description": "metaDataSavedFor",
@@ -307,7 +307,7 @@
     },
     "moreOptions": "Més opcions",
     "mouseDragSupport": "Arrastrar utilitzant el ratolí",
-    "musicAlbum": "Album",
+    "musicAlbum": "{count, plural, one{Album} other{Albums}}",
     "name": "Nom",
     "navigation": "Navegació",
     "navigationDashboard": "Tauler",
@@ -548,7 +548,7 @@
     "settingsPosterPinch": "Pinçar amb dos dits per escalar posters",
     "settingsPosterSize": "Mida de poster",
     "settingsPosterSlider": "Mostrar control lliscant per l'escala",
-    "settingsProfileDesc": "Pantalla de bloqueig, URL local",
+    "settingsProfileDesc": "Pantalla de bloqueig, URL local, Seerr",
     "settingsProfileTitle": "Perfil",
     "settingsQuickConnectTitle": "Quick connect",
     "settingsSecurity": "Seguretat",
@@ -649,7 +649,7 @@
     "unknown": "Desconegut",
     "useDefaults": "Utilitzar valors per defecte",
     "userName": "Nom d'usuari",
-    "video": "Vídeo",
+    "video": "{count, plural, one{Video} other{Videos}}",
     "videoScaling": "Escalat de video",
     "videoScalingContain": "Conté",
     "videoScalingCover": "Coberta",
@@ -659,7 +659,7 @@
     "videoScalingFillScreenTitle": "Omplir pantalla",
     "videoScalingFitHeight": "Ajustar alçada",
     "videoScalingFitWidth": "Ajustar llargada",
-    "videoScalingScaleDown": "Empetitir",
+    "videoScalingScaleDown": "Reduir",
     "viewPhotos": "Veure fotos",
     "watchOn": "Veure a",
     "writer": "{count, plural, other{Escriptor} two{Escriptors}}",
@@ -799,7 +799,7 @@
     "unableToPlayMedia": "Hi ha hagut un error trobat un tipus de mitja compatible",
     "errorOpeningMedia": "Alguna cosa ha anat malament al provar de reproduir aquest mitjà",
     "unableToPlayBooksOnWeb": "De moment, els llibres no estan suportats a la web",
-    "defaultFilterForLibrary": "Filtre predeterminat per la Biblioteca",
+    "defaultFilterForLibrary": "Definir filtre predeterminat per la Biblioteca",
     "updateFilterForLibrary": "Actualitzar filtre",
     "removeFilterForLibrary": "Esborrar {filter}?",
     "@removeFilterForLibrary": {
@@ -1078,8 +1078,8 @@
     "screensaverBlack": "Negre",
     "playerSettingsScreensaverTitle": "Salvapantalles",
     "playerSettingsScreensaverDesc": "Selecciona el salvapantalles que es mostrarà després d'un temps d'inactivitat",
-    "settingsLocalUrlTitle": "URL del servidor local",
-    "settingsLocalUrlSetTitle": "Configurar URL Local",
+    "settingsLocalUrlTitle": "URL del servidor Jellyfin local",
+    "settingsLocalUrlSetTitle": "Configurar URL Local de Jellyfin",
     "generateLoginLink": "Codi per a {userName}",
     "@generateLoginLink": {
         "description": "Code for a user to share",
@@ -1121,5 +1121,14 @@
             }
         }
     },
-    "gestures": "Gestos"
+    "gestures": "Gestos",
+    "dashboardRecentlyAddedItems": "{name} Afegit recentment",
+    "@dashboardRecentlyAddedItems": {
+        "description": "Recently added items on home screen",
+        "placeholders": {
+            "name": {
+                "type": "String"
+            }
+        }
+    }
 }
