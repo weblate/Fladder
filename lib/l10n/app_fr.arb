@@ -2187,5 +2187,16 @@
     "codeMismatch": "Ne correspond pas. Réessayez.",
     "unreadableAccountsLogInAgain": "Certains comptes enregistrés n'ont pas pu être chargés. Reconnectez-vous pour les restaurer.",
     "impellerRendererTitle": "Moteur de rendu Impeller",
-    "impellerRendererDesc": "Utiliser le moteur de rendu Impeller de Flutter. Désactivez-le pour utiliser Skia si les dégradés ou effets s'affichent mal sur votre GPU. Nécessite un redémarrage."
+    "impellerRendererDesc": "Utiliser le moteur de rendu Impeller de Flutter. Désactivez-le pour utiliser Skia si les dégradés ou effets s'affichent mal sur votre GPU. Nécessite un redémarrage.",
+    "sideBar": "Panneau latéral",
+    "lyrics": "Paroles",
+    "stopSelection": "Annuler les {count} sélections",
+    "@stopSelection": {
+        "description": "stopSelection",
+        "placeholders": {
+            "count": {
+                "type": "int"
+            }
+        }
+    }
 }
