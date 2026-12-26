@@ -758,5 +758,6 @@
     "appLockPattern": "תבנית",
     "confirmPin": "אישור PIN",
     "drawPattern": "צייר תבנית",
-    "confirmPattern": "צייר את התבנית שוב"
+    "confirmPattern": "צייר את התבנית שוב",
+    "enterPin": "היכנס PIN"
 }
