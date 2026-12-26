@@ -2198,5 +2198,6 @@
                 "type": "int"
             }
         }
-    }
+    },
+    "requestPermission": "Demande de permission"
 }
